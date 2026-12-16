@@ -66,29 +66,27 @@ El proyecto cuenta con **13 pruebas unitarias automatizadas** (superadas al 100%
    git clone https://github.com/jolurn/SistemaAcademico.git
    cd SistemaAcademico
 
-1. Clona este repositorio y abre la solución (`SistemaAcademico.sln`) en Visual Studio:
-   ```bash
-   git clone https://github.com/jolurn/SistemaAcademico.git
-   cd SistemaAcademico
-
 2. Configura la cadena de conexión y los parámetros JWT mediante variables de entorno o User Secrets (sin subir secretos reales al repositorio):
    ```bash
    ConnectionStrings__DefaultConnection="Server=TU_SERVIDOR;Database=SistemaAcademico;User Id=TU_USUARIO;Password=TU_PASSWORD;TrustServerCertificate=True;"
-Jwt__Key="TU_CLAVE_SECRETA_SEGURA"
-Jwt__Issuer="SistemaAcademicoAPI"
-Jwt__Audience="SistemaAcademicoClient"
+   Jwt__Key="TU_CLAVE_SECRETA_SEGURA"
+   Jwt__Issuer="SistemaAcademicoAPI"
+   Jwt__Audience="SistemaAcademicoClient"
+   ```
 
 3. Restaura, compila y ejecuta las pruebas unitarias:
    ```bash
    dotnet restore
    dotnet build
    dotnet test
+   ```
    
 4. Ejecuta la API y abre Swagger UI:
    ```bash
    dotnet run --project Academico.API/Academico.API.csproj
    
    Swagger: https://localhost:7256/swagger (o el puerto configurado en launchSettings.json)
+   ```
 
 Docfx (opcional): docfx docfx.json --serve en http://localhost:8080
 

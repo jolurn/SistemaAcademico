@@ -1,0 +1,10 @@
+<Solution>
+  <Folder Name="/Elementos de la solución/">
+    <File Path=".gitignore" />
+    <File Path="README.md" />
+  </Folder>
+  <Project Path="Academico.API/Academico.API.csproj" />
+  <Project Path="Academico.Core/Academico.Core.csproj" />
+  <Project Path="Academico.Infrastructure/Academico.Infrastructure.csproj" />
+  <Project Path="Academico.Tests/Academico.Tests.csproj" />
+</Solution>

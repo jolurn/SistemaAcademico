@@ -1,0 +1,22 @@
+## Ignorar carpetas de compilación
+[Bb]in/
+[Oo]bj/
+
+## Ignorar configuración de Visual Studio
+.vs/
+*.user
+*.suo
+
+## Ignorar archivos generados por DocFX
+_site/
+api/
+
+## Ignorar resultados de pruebas
+TestResults/
+
+## Ignorar archivos del sistema
+.DS_Store
+Thumbs.db
+
+*.mdf
+*.ldf

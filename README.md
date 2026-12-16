@@ -63,7 +63,7 @@ El proyecto cuenta con **13 pruebas unitarias automatizadas** (superadas al 100%
 
 1. Clona este repositorio y abre la solución (`SistemaAcademico.sln`) en Visual Studio:
    ```bash
-   git clone [https://github.com/jolurn/SistemaAcademico.git](https://github.com/jolurn/SistemaAcademico.git)
+   git clone https://github.com/jolurn/SistemaAcademico.git
    cd SistemaAcademico
 
 2. Configura la cadena de conexión y los parámetros JWT mediante variables de entorno o User Secrets (sin subir secretos reales al repositorio):
